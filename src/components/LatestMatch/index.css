@@ -1,0 +1,92 @@
+/* Write your CSS here */
+.latest-match-container {
+  padding: 20px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  max-width: 98%;
+}
+.top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.competitng-team-heading {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: bree serif;
+}
+.date {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: bree serif;
+}
+.venue {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: bree serif;
+}
+.result {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: bree serif;
+}
+.competing-team-logo {
+  height: 60px;
+  width: 80px;
+}
+.line {
+  color: #475569;
+}
+.heading {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: bree serif;
+}
+.value {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: bree serif;
+}
+
+@media (min-width: 768px) {
+  .line {
+    display: none;
+  }
+  .latest-match-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding:30px;
+  }
+  .competitng-team-heading {
+    font-size: 32px;
+  }
+  .date {
+    font-size: 32px;
+  }
+  .venue {
+    font-size: 24px;
+  }
+  .result {
+    font-size: 24px;
+  }
+  .competing-team-logo {
+    height: 220px;
+    width: 240px;
+  }
+  .heading {
+    font-size: 26px;
+  }
+  .value {
+    font-size: 22px;
+  }
+  .bottom-section {
+    text-align: right;
+  }
+}
+

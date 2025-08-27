@@ -1,0 +1,67 @@
+/* Write your CSS here */
+.match-card-container {
+  background-color: #1e293b;
+  padding: 10px;
+  border-radius: 12px;
+  min-width: 42%;
+  max-width: 42%;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+}
+.match-card-logo {
+  height: 60px;
+  width: 80px;
+}
+.match-card-team-name {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: Roboto;
+  text-align: center;
+}
+.match-card-result {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: Roboto;
+  text-align: center;
+}
+.status-won {
+  color: #18ed66;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: Roboto;
+}
+.status-lost {
+  color: #e31a1a;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: Roboto;
+}
+
+@media (min-width: 768px) {
+  .match-card-container {
+    min-width: 30%;
+    max-width: 30%;
+    padding:20px;
+  }
+  .match-card-logo {
+    height: 160px;
+    width: 200px;
+  }
+  .match-card-team-name {
+    font-size: 32px;
+  }
+  .match-card-result {
+    font-size: 26px;
+  }
+  .status-lost {
+    font-size: 26px;
+  }
+  .status-won {
+    font-size: 26px;
+  }
+}
